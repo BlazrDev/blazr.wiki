@@ -39,3 +39,8 @@ BLZR_CLIENT_FATAL(message)
 ```cpp
 BLZR_CLIENT_CRITICAL(message)
 ```
+
+### Example:
+```cpp
+BLZR_CORE_WARN("This is a warning!");
+```
