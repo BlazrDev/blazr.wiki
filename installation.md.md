@@ -7,6 +7,7 @@ If you are on Linux, first, make sure that you have the following things install
 * [GCC Compiler](https://gcc.gnu.org/)
 * [premake5](https://premake.github.io/)
 * [make](https://github.com/wkusnierczyk/make)
+
 Then, run the following commands:
 ```bash
 git clone https://github.com/Chameleeon/blazr.git
