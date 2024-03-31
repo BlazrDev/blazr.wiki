@@ -5,4 +5,4 @@
 - [Installation Guide](https://github.com/BlazrDev/blazr/wiki/Installation-Guide)
 - [Quick Start](quickstart.md)
 - [Logging](Logging)
-- [Event System](events.md)
+- [Events](https://github.com/BlazrDev/blazr/wiki/Events)
