@@ -2,8 +2,8 @@
 
 For logging we use the **Log** class which is located in the **Blazr** namespace.
 There are two loggers:
-> - Core logger (BLZR_CORE)
-> - Client logger (BLZR_CLIENT)
+- Core logger (BLZR_CORE)
+- Client logger (BLZR_CLIENT)
 
 To use these loggers, you can use predefined macros:
 ### - Core Logger:
