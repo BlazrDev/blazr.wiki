@@ -34,7 +34,7 @@ Events of this type are used to create events when a keyboard button has been pr
 * KeyPressedEvent
 * KeyReleasedEvent
 
-**For different key codes, refer to:** [Key Codes](https://github.com/BlazrDev/blazr/wiki/keycodes.md)
+**For different key codes, please refer to:** [Key Codes](https://github.com/BlazrDev/blazr/wiki/keycodes.md)
 
 ### Mouse Events
 Events of this type are used to create events for mouse actions, such as a mouse button being pressed, released, the mouse being moved, as well as scrolling. The events provided are:
@@ -43,4 +43,4 @@ Events of this type are used to create events for mouse actions, such as a mouse
 * MouseMovedEvent
 * MouseScrolledEvnt
 
-**For different mouse button codes, refer to:** [Mouse Codes]()
+**For different mouse button codes, please refer to:** [Mouse Codes](https://github.com/BlazrDev/blazr/wiki/Mouse-Codes)
