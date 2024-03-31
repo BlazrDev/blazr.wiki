@@ -1,15 +1,15 @@
-# Different mouse button codes
+# Available mouse button codes
 
-* Button0 - 0
-* Button1 - 1
-* Button2 - 2
-* Button3 - 3
-* Button4 - 4
-* Button5 - 5
-* Button6 - 6
-* Button7 - 7
+* Button0
+* Button1
+* Button2
+* Button3
+* Button4
+* Button5
+* Button6
+* Button7
 
-* ButtonLast - Button7
-* ButtonLeft - Button0
-* ButtonRight - Button1
-* ButtonMiddle - Button2
+* ButtonLast
+* ButtonLeft
+* ButtonRight 
+* ButtonMiddle
