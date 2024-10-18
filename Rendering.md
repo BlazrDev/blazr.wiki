@@ -6,7 +6,7 @@ RenderAPI::BeginBatch()
 ```
 function. Then you can add quads to the batch using 
 ```cpp
-RenderAPI::DraRectangle()
+RenderAPI::DrawRectangle()
 ```
 function. At the end of the batch, use 
 ```cpp
