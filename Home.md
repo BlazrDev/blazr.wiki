@@ -1,4 +1,4 @@
-#Welcome to the blazr wiki!
+# Welcome to the blazr wiki!
 
 ## Getting Started
 
